@@ -4,12 +4,6 @@
 
 ---
 
-## 📱 Screenshots
-
-> _Add your app screenshots here_
-
----
-
 ## ✨ Features
 
 ### 🏠 Dashboard
